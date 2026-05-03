@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Вячеслав & Алёна | Свадьба 26 июля 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    /* === все стили (адаптированы под новый блок) === */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #5a6348;
+        background: #f9f7f2;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+    .paper-section {
+        position: relative; background: #fffef9; margin: 40px auto; padding: 40px 50px;
+        box-shadow: 0 5px 15px rgba(90, 99, 72, 0.1), inset 0 0 0 1px rgba(90, 99, 72, 0.05);
+        border-radius: 5px; border: 1px solid rgba(139, 150, 108, 0.1);
+    }
+    h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; color: #4a5238; }
+    h1 { font-size: 3.5rem; text-align: center; margin-bottom: 10px; letter-spacing: 3px; }
+    h2 {
+        font-size: 2.2rem; text-align: center; margin: 40px 0 20px; position: relative;
+        padding-bottom: 15px;
+    }
+    h2::after {
+        content: ""; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+        width: 80px; height: 2px; background: linear-gradient(90deg, transparent, #8B966C, transparent);
+    }
+    h3 { font-size: 1.8rem; margin: 25px 0 15px; color: #6B7555; }
+    header { text-align: center; padding: 60px 20px 40px; position: relative; }
+    .names { font-size: 4.5rem; font-weight: 600; letter-spacing: 2px; margin-bottom: 15px; color: #4a5238; line-height: 1.1; }
+    .date { font-size: 1.8rem; font-weight: 300; margin-bottom: 30px; color: #8B966C; letter-spacing: 5px; }
+    .quote {
+        font-style: italic; max-width: 600px; margin: 30px auto; padding: 20px; font-size: 1.2rem;
+        color: #6B7555; border-left: 3px solid #C5C8B6; background: rgba(255, 254, 249, 0.7); border-radius: 3px;
+    }
+    .quote-author { text-align: right; margin-top: 10px; font-size: 1rem; color: #8B966C; }
+    .calendar { max-width: 500px; margin: 30px auto; border-collapse: collapse; font-family: 'Montserrat', sans-serif; }
+    .calendar th { padding: 12px; background: #f0efe7; color: #5a6348; font-weight: 500; border: 1px solid #e0ded5; }
+    .calendar td { width: 14.28%; height: 45px; text-align: center; vertical-align: middle; border: 1px solid #e0ded5; position: relative; }
+    .wedding-day { background: #8B966C; color: white !important; font-weight: 600; }
+    .wedding-day::after { content: "♥"; position: absolute; top: 2px; right: 2px; font-size: 10px; color: rgba(255,255,255,0.8); }
+    .program { display: flex; flex-direction: column; gap: 25px; max-width: 700px; margin: 30px auto; }
+    .program-item { display: flex; align-items: flex-start; padding-bottom: 25px; border-bottom: 1px dashed #d0cec2; }
+    .program-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .program-time { font-weight: 600; font-size: 1.3rem; color: #8B966C; min-width: 80px; padding-right: 20px; }
+    .program-details h4 { font-size: 1.4rem; margin-bottom: 5px; color: #5a6348; }
+    .program-location { color: #8B966C; font-style: italic; margin-top: 5px; }
+
+    /* Стили для нового блока с вопросами */
+    .info-block {
+        background: #f7f6f0; padding: 35px; border-radius: 8px; margin: 30px 0;
+        border-left: 4px solid #8B966C; box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .info-block .intro-text {
+        font-size: 1.2rem; font-weight: 500; margin-bottom: 25px; color: #4a5238;
+        text-align: center; font-family: 'Cormorant Garamond', serif;
+    }
+    .questions-list { list-style: none; max-width: 650px; margin: 0 auto; }
+    .questions-list li {
+        padding: 18px 0 18px 50px; position: relative; border-bottom: 1px dashed #e0ddd1;
+        font-size: 1.1rem; color: #5a6348;
+    }
+    .questions-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .questions-list li::before {
+        content: "✧"; position: absolute; left: 5px; top: 18px; color: #8B966C;
+        font-size: 1.5rem; line-height: 1;
+    }
+    .sub-option {
+        display: block; margin-left: 25px; margin-top: 8px; font-size: 0.95rem;
+        color: #6B7555; list-style: circle;
+    }
+    .contact-note {
+        margin-top: 30px; text-align: center; font-size: 1.1rem; color: #4a5238;
+        background: #fffef9; padding: 20px; border-radius: 8px;
+        border: 1px solid rgba(139, 150, 108, 0.2);
+    }
+    .contact-note i { color: #8B966C; margin-right: 8px; }
+    .contact-note strong { color: #4a5238; font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; }
+
+    footer { text-align: center; padding: 40px 20px; margin-top: 40px; color: #8B966C; font-size: 0.9rem; border-top: 1px solid #e8e5db; }
+    .hearts { color: #e8a0a0; margin: 20px 0; font-size: 1.5rem; letter-spacing: 10px; }
+    .separator { height: 1px; background: linear-gradient(90deg, transparent, #C5C8B6, transparent); margin: 40px 0; }
+
+    /* Адаптивность */
+    @media (max-width: 768px) {
+        h1 { font-size: 2.8rem; } .names { font-size: 3.5rem; } .date { font-size: 1.5rem; }
+        .paper-section { padding: 30px 25px; margin: 30px auto; }
+        .program-item { flex-direction: column; }
+        .program-time { padding-right: 0; margin-bottom: 5px; }
+        .info-block { padding: 25px 20px; }
+        .questions-list li { padding-left: 40px; font-size: 1rem; }
+    }
+    @media (max-width: 480px) {
+        h1 { font-size: 2.2rem; } .names { font-size: 2.8rem; }
+        .paper-section { padding: 25px 20px; margin: 20px auto; }
+        .calendar th, .calendar td { padding: 8px 5px; font-size: 0.9rem; }
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <!-- Шапка -->
+    <div class="paper-section">
+        <header>
+            <h1 class="names">ВЯЧЕСЛАВ & АЛЁНА</h1>
+            <div class="date">26 ИЮЛЯ 2026</div>
+            <div class="quote">
+                «Любовь — это единственная реальность, которая имеет значение в нашей жизни».
+                <div class="quote-author">Фёдор Достоевский</div>
+            </div>
+            <h2>РОДНЫЕ И ЛЮБИМЫЕ</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 30px; font-size: 1.1rem;">
+                С радостью сообщаем вам о важном событии в нашей жизни — мы женимся!<br>
+                Будем счастливы отметить этот радостный день вместе с вами!
+            </p>
+            <h3>ИЮЛЬ 2026</h3>
+            <table class="calendar">
+                <thead><tr><th>Пн</th><th>Вт</th><th>Ср</th><th>Чт</th><th>Пт</th><th>Сб</th><th>Вс</th></tr></thead>
+                <tbody>
+                <tr><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+                <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+                <tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td></tr>
+                <tr><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td class="wedding-day">26</td></tr>
+                <tr><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td></td><td></td></tr>
+                </tbody>
+            </table>
+        </header>
+    </div>
+
+    <!-- Программа дня -->
+    <div class="paper-section">
+        <section>
+            <h2>ПРОГРАММА ДНЯ</h2>
+            <div class="program">
+                <div class="program-item"><div class="program-time">14:40</div><div class="program-details"><h4>Сбор гостей</h4><p>Возьмите с собой улыбку и хорошее настроение</p></div></div>
+                <div class="program-item"><div class="program-time">15:00</div><div class="program-details"><h4>Торжественная регистрация</h4><p class="program-location">Отдел ЗАГС, Копейск, проспект Славы 6</p><p>Может быть трогательно, разрешается всплакнуть</p></div></div>
+                <div class="program-item"><div class="program-time">16:00</div><div class="program-details"><h4>Свадебный ужин</h4><p class="program-location">Садовые участки №2 завода Пластмасс, 10 аллея, дом 298</p><p>Самое время для вкусной еды, танцев и развлечений</p></div></div>
+            </div>
+            <div class="separator"></div>
+
+            <!-- НОВЫЙ БЛОК С ВОПРОСАМИ ДЛЯ ГОСТЕЙ -->
+            <h3>ПОДТВЕРЖДЕНИЕ ПРИСУТСТВИЯ</h3>
+            <div class="info-block">
+                <p class="intro-text">
+                    <i style="margin-right: 10px;"></i> 
+                    Мы очень хотим, чтобы в день нашей любви каждый почувствовал себя как дома — радостно, уютно и по‑особенному счастливо. Поэтому просим вас <strong>в ответном сообщении</strong> указать:
+                </p>
+                <ul class="questions-list">
+			<li>
+                        <strong>Сможете ли вы присутствовать?</strong>
+      
+                    </li>
+
+                     <li>
+                        <strong>Какие напитки вы предпочитаете? </strong> (можно выбрать несколько)
+                        <span class="sub-option">— Красное вино</span>
+			<span class="sub-option">— Белое вино</span>
+			<span class="sub-option">— Шампанское</span>
+                        <span class="sub-option">— Водка</span>
+			<span class="sub-option">— Компот</span>
+			<span class="sub-option">— Сок (укажите свой любимый вкус)</span>
+                        <span class="sub-option">— Другое (напишите свой вариант)</span>
+                    </li>
+                </ul>
+                </div>
+        </section>
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="hearts">♥ ♥ ♥</div>
+        <p>С любовью, Вячеслав и Алёна</p>
+        <p>Июль 2026</p>
+    </footer>
+</div>
+
+<!-- Легкая анимация появления секций -->
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    });
+</script>
+</body>
+</html>
